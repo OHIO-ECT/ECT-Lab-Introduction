@@ -48,7 +48,7 @@ Within a subnetwork this class requires a set of policies that must be adhered t
 - A2. The IPv6 default gateway (Router) will use the **::1** address
 - B. All other statically assigned IPs (including other routers that are not the default gateway) start at the **beginning of the range**
 - C. DHCP pools are between the statically addressed clients and the default gateway
-- D. Unless stated otherwise use the following DNS name servers: **132.235.9.75, 132.235.200.41**
+- D. Unless stated otherwise use the following DNS name servers: **132.235.132.73, 132.235.132.79**
 
 ## ENE: Network Simulation Without GNS3
 
